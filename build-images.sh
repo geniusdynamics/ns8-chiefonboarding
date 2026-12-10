@@ -19,9 +19,7 @@ reponame="chiefonboarding"
 corepack_version=0.36.0
 
 # renovate: datasource=docker packageName=docker.io/chiefonboarding/chiefonboarding
-APP_VERSION=v2.5.2
-
-
+APP_VERSION=v2.5.3
 # Create a new empty container image
 container=$(buildah from scratch)
 
